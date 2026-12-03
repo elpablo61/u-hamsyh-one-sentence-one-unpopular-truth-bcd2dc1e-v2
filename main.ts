@@ -1,5 +1,6 @@
 // One Sentence, One Unpopular Truth — entry program (Node 22, erasable TS).
 // Writes the single entry line to <MAKEFUN_OUTPUT_DIR>/entry.txt.
+// Contract: one sentence, one line, copied exactly as written — no extra newline appended.
 import { mkdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 
